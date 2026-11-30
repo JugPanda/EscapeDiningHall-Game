@@ -23,8 +23,13 @@ C# and Unity
 ## Layers
 
 1 - Ground
+
 2 - WalkInFront
+
 3 - Collision
+
 3.5 - Player
+
 4 - WalkBehind
+
 5 - Decor
