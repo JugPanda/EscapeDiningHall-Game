@@ -39,6 +39,9 @@ C# and Unity
 
 Clone this repo or download it as a zip. Then, go to the "Exported" folder and run the "EscapeDiningHall-Game" exe file.
 
+
+## Resources
+
 [Build Any 2D Top Down Game in Unity / Modular Template Tutorial (45+ Features)](https://www.youtube.com/watch?v=HAVp6Z8b4xA&list=PLaaFfzxy_80HtVvBnpK_IjSC8_Y9AOhuP)
 
 [HOW TO KILL AND RESPAWN PLAYER-Unity Tutorial](https://www.youtube.com/watch?v=H69PfxOr6bk)
