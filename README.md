@@ -4,13 +4,14 @@ This is a relatable entertaining thriller game for people to play during their f
 
 ## MVP Scope
 
-2D video game where you have to escape a dining hall and find your phone to escape before the scanner attendant catches you.
+2D video game where you have to run from a scanner attendant in a dining hall before the it catches you.
 
 ## Future Plans
 
 Fully developed map
 Fully implemented art assets
 Enemy AI with complex pathfinding
+Implement inventory system where you can pick a phone and use it to escape
 Publish game on itch.io
 
 ## Tech Stack
