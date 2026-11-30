@@ -5782,7 +5782,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 91469f6f18a5bf6459b332c37e1a746a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KillPlayer
-  Respawn: 1
+  Respawn: 0
 --- !u!1 &1491090233
 GameObject:
   m_ObjectHideFlags: 0
