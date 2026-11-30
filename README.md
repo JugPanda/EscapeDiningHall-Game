@@ -48,3 +48,7 @@ Clone this repo or download it as a zip. Then, go to the "Exported" folder and r
 [HOW TO KILL AND RESPAWN PLAYER-Unity Tutorial](https://www.youtube.com/watch?v=H69PfxOr6bk)
 
 [How To Export Unity Project As Exe File / Unity Build Exe / Unity Export Exe / Unity Tutorial](https://www.youtube.com/watch?v=KodgZu21PC8)
+
+## Video
+
+[Demo Walkthrough](https://drive.google.com/file/d/19-B3iL-UQTYOdWhJqEBz4cDbbgOHqCFD/view?usp=sharing)
