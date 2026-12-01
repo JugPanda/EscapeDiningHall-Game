@@ -46,6 +46,8 @@ Clone this repo or download it as a zip. Then, go to the "Exported" folder and r
 
 When cloning this repo, use "git lfs install" to setup or install from the [Git LFS Install Website](https://git-lfs.com/) because this project has Git LFS files.
 
+Or play on the web here: [Escape the Dining Hall Web Build](https://play.unity.com/en/games/bd816d7f-2261-4af1-95b7-cf6a817a45ec/web-build)
+
 
 ## Controls
 
