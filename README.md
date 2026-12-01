@@ -9,9 +9,13 @@ This is a relatable entertaining thriller game for people to play during their f
 ## Future Plans
 
 Fully developed map
+
 Fully implemented art assets
+
 Enemy AI with complex pathfinding
+
 Implement inventory system where you can pick a phone and use it to escape
+
 Publish game on itch.io
 
 ## Tech Stack
