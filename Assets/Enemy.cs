@@ -34,7 +34,7 @@ public class Enemy : MonoBehaviour
         // Check if there is a target
         if (target)
         {
-            // Change the direction the enemy will move based on the tagert's position
+            // Change the direction the enemy will move based on the target's position
             Vector3 direction = (target.position - transform.position).normalized;
             moveDirection = direction;
         }
