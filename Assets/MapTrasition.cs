@@ -9,7 +9,7 @@ public class MapTrasition : MonoBehaviour
     // Camera object using the Cinemachine package
     CinemachineConfiner2D confiner;
 
-    // Direction the player is facing
+    // Declare direction variable
     [SerializeField] Direction direction;
 
     // The additional value that will be added to the player's position to avoid running into the other map boundary
@@ -37,7 +37,7 @@ public class MapTrasition : MonoBehaviour
     {
         Vector3 newPos = player.transform.position;
 
-        // Check each case to determine which way the player is facing and determine the correction change in position
+        // Check each case to determine which way the player is facing and determine the correct change in position
         switch (direction)
         {
             case Direction.Up:

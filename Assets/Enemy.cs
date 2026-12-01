@@ -3,7 +3,7 @@ using UnityEngine.SceneManagement;
 
 public class Enemy : MonoBehaviour
 {
-    // The speed of the Enemy
+    // The speed of the enemy
     public float moveSpeed = 2f;
 
     // Rigid body of the enemy
@@ -12,7 +12,7 @@ public class Enemy : MonoBehaviour
     // Target that the enemy will follow
     Transform target;
 
-    // Direction the enemy is facing
+    // Declare the direction the enemy will move in
     Vector2 moveDirection;
 
     private void Awake()
