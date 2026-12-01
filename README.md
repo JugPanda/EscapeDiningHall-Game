@@ -38,8 +38,15 @@ C# and Unity
 
 ## Download Instructions
 
-Clone this repo or download it as a zip. Then, go to the "Exported" folder and run the "EscapeDiningHall-Game" exe file.
+Clone this repo or download it as a zip. Then, go to the "Exported" folder and run the "EscapeDiningHall-Game" exe file to run it in Windows.
 
+When cloning this repo, use "git lfs intstall" to setup or install from the [Git LFS Install Website](https://git-lfs.com/) because this project has Git LFS files.
+
+
+## Controls
+
+WASD/Arrow Keys - Walk
+TAB - Access Menus
 
 ## Resources
 
@@ -48,6 +55,8 @@ Clone this repo or download it as a zip. Then, go to the "Exported" folder and r
 [HOW TO KILL AND RESPAWN PLAYER-Unity Tutorial](https://www.youtube.com/watch?v=H69PfxOr6bk)
 
 [How To Export Unity Project As Exe File / Unity Build Exe / Unity Export Exe / Unity Tutorial](https://www.youtube.com/watch?v=KodgZu21PC8)
+
+[How do I clone a repository that includes Git LFS files?](https://stackoverflow.com/questions/56283415/how-do-i-clone-a-repository-that-includes-git-lfs-files)
 
 
 ## Video

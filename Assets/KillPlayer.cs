@@ -18,7 +18,7 @@ public class KillPlayer : MonoBehaviour
         
     }
 
-    // Runs when enemy collides with the player
+    // Runs when enemy collides with an object
     private void OnCollisionEnter2D(Collision2D collision)
     {
         // Check if the object the enemy runs into has the "Player" tag
