@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class SaveController : MonoBehaviour
 {
+    // Location of where the data is being saved
     private string saveLocation;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created

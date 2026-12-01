@@ -3,7 +3,10 @@ using UnityEngine.UI;
 
 public class TabController : MonoBehaviour
 {
+    // Contains the images the tabs hold
     public Image[] tabImages;
+
+    // Contains the pages inside each tab
     public GameObject[] pages;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created

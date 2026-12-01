@@ -3,6 +3,7 @@ using UnityEngine.SceneManagement;
 
 public class KillPlayer : MonoBehaviour
 {
+    // Scene number the game will load after the player dies
     public int Respawn;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created

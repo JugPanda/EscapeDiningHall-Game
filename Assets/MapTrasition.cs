@@ -3,10 +3,16 @@ using UnityEngine;
 
 public class MapTrasition : MonoBehaviour
 {
-    // Variables
+    // PolygonCollider object to represent the boundary of each section of the game
     [SerializeField] PolygonCollider2D mapBoundary;
+
+    // Camera object using the Cinemachine package
     CinemachineConfiner2D confiner;
+
+    // Direction the player is facing
     [SerializeField] Direction direction;
+
+    // The additional value that will be added to the player's position to avoid running into the other map boundary
     [SerializeField] float additivePos = 2f;
 
     enum Direction { Up, Down, Left, Right }

@@ -3,10 +3,16 @@ using UnityEngine.SceneManagement;
 
 public class Enemy : MonoBehaviour
 {
-    // Variables
+    // The speed of the Enemy
     public float moveSpeed = 2f;
+
+    // Rigid body of the enemy
     Rigidbody2D rb;
+
+    // Target that the enemy will follow
     Transform target;
+
+    // Direction the enemy is facing
     Vector2 moveDirection;
 
     private void Awake()
@@ -28,11 +34,9 @@ public class Enemy : MonoBehaviour
         // Check if there is a target
         if (target)
         {
+            // Change the direction the enemy is facing based on the tagert's position
             Vector3 direction = (target.position - transform.position).normalized;
             moveDirection = direction;
-
-            // float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
-            // rb.rotation = angle;
         }
     }
 
