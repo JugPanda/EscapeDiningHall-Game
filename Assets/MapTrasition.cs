@@ -37,7 +37,7 @@ public class MapTrasition : MonoBehaviour
     {
         Vector3 newPos = player.transform.position;
 
-        // Check each case to determine which way the player is facing and determine the correct change in position
+        // Check each case to determine which way the boundary is approached and add the necessary value to the player's position
         switch (direction)
         {
             case Direction.Up:
