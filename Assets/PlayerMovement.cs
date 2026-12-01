@@ -18,9 +18,11 @@ public class PlayerMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        // Set the linear velocity of the rigid body
         rb.linearVelocity = moveInput * moveSpeed;
     }
 
+    // Animates player based on its state
     public void Move(InputAction.CallbackContext context)
     {
         animator.SetBool("isWalking", true);

@@ -17,8 +17,10 @@ public class KillPlayer : MonoBehaviour
         
     }
 
+    // Runs when enemy collides with the player
     private void OnCollisionEnter2D(Collision2D collision)
     {
+        // Check if the object the enemy runs into has the "Player" tag
         if (collision.gameObject.tag == "Player")
         {
             SceneManager.LoadScene(Respawn);

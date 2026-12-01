@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class MapTrasition : MonoBehaviour
 {
+    // Variables
     [SerializeField] PolygonCollider2D mapBoundary;
     CinemachineConfiner2D confiner;
     [SerializeField] Direction direction;
@@ -15,18 +16,22 @@ public class MapTrasition : MonoBehaviour
         confiner = FindAnyObjectByType<CinemachineConfiner2D>();
     }
 
+    // Runs when there is a collision between the map boundary
     private void OnTriggerEnter2D(Collider2D collision)
     {
+        // Check if there is a collision between the map boundary and the player
         if (collision.gameObject.CompareTag("Player")) {
             confiner.BoundingShape2D = mapBoundary;
             UpdatePlayerPosition(collision.gameObject);
         }
     }
 
+    // Update the position of the player after the run into the map boundary transition point
     private void UpdatePlayerPosition(GameObject player)
     {
         Vector3 newPos = player.transform.position;
 
+        // Check each case to determine which way the player is facing and determine the correction change in position
         switch (direction)
         {
             case Direction.Up:
@@ -43,6 +48,7 @@ public class MapTrasition : MonoBehaviour
                 break;
         }
 
+        // Set the new position of the player
         player.transform.position = newPos;
     }
 }
