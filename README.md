@@ -40,12 +40,13 @@ C# and Unity
 
 Clone this repo or download it as a zip. Then, go to the "Exported" folder and run the "EscapeDiningHall-Game" exe file to run it in Windows.
 
-When cloning this repo, use "git lfs intstall" to setup or install from the [Git LFS Install Website](https://git-lfs.com/) because this project has Git LFS files.
+When cloning this repo, use "git lfs install" to setup or install from the [Git LFS Install Website](https://git-lfs.com/) because this project has Git LFS files.
 
 
 ## Controls
 
 WASD/Arrow Keys - Walk
+
 TAB - Access Menus
 
 
